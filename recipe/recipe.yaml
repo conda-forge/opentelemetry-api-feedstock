@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.45.2"
+  version: "1.45.3"
 
 package:
   name: opentelemetry-api
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-api/opentelemetry_api-${{ version }}.tar.gz
-  sha256: d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4
+  sha256: 3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5
 
 build:
   number: 0
